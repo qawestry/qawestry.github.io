@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090909" />
+    <meta name="description" content="AM-portfolio - video editing & development by Artem Morozov." />
+    <title>AM-portfolio - Artem Morozov</title>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="topbar">
+      <a class="brand" href="#top">AM<span>®</span></a>
+      <nav aria-label="Основная навигация">
+        <a href="#work">WORK</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <a class="availability" href="#contact"><i></i> AVAILABLE FOR WORK</a>
+      <div class="vinyl-box">
+        <button class="vinyl" type="button" aria-label="Включить или выключить музыку" aria-pressed="false">
+          <span class="disc"><span class="vinyl-label">AM<br />beats</span></span>
+        </button>
+        <div class="vinyl-text"><span class="vinyl-hint">нажми на пластинку →</span><a class="vinyl-caption" href="https://soundcloud.com/mac_instrumental/all-caps-instrumental" target="_blank" rel="noreferrer">MF DOOM · SoundCloud</a></div>
+      </div>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    </header>
+
+    <iframe class="sc-player" title="Плеер SoundCloud" allow="autoplay" tabindex="-1" aria-hidden="true"
+      src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fsoundcloud.com%2Fmac_instrumental%2Fall-caps-instrumental&amp;auto_play=false"></iframe>
+
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow"><span>INDEPENDENT CREATIVE</span><span>EKATERINBURG / ONLINE</span></div>
+        <h1>ARTEM<br /><span>MOROZOV</span><sup>®</sup></h1>
+        <div class="hero-bottom">
+          <p class="role">VIDEO EDITOR <b>×</b> DEVELOPER</p>
+          <p class="intro">Собираю визуальные истории.<br />Создаю цифровые штуки.</p>
+          <a class="round-link" href="#work" aria-label="Перейти к работам">↓</a>
+        </div>
+      </section>
+
+      <section class="work section" id="work">
+        <div class="section-head"><span>01 / SELECTED WORK</span><span>VIDEO + DIGITAL</span></div>
+        <div class="work-heading"><h2>MADE<br /><em>BY ME.</em></h2><p>Несколько направлений.<br />Один авторский подход.</p></div>
+        <div class="project-grid">
+          <div class="project project-video">
+            <div class="project-art art-one">
+              <iframe src="https://www.youtube-nocookie.com/embed/YK0rOCOjwNI" title="Видеомонтаж" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+            <div class="project-meta"><h3>VIDEO EDITING</h3><span>01 - MOTION / CUT / COLOR</span></div>
+          </div>
+          <div class="project project-dev">
+            <div class="project-art art-two"><span class="art-label">DEV / 002</span><canvas class="snake" tabindex="0" aria-label="Игра змейка: стрелки или свайп"></canvas></div>
+            <div class="project-meta"><h3>DEVELOPMENT</h3><span>02 - WEB / CODE / INTERACTION</span></div>
+          </div>
+        </div>
+        <p class="hint">Здесь появятся твои реальные проекты - видео, сайты и интерактивные работы.</p>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-head"><span>02 / ABOUT</span><span>THE PERSON BEHIND THE SCREEN</span></div>
+        <div class="about-layout">
+          <h2>NOT JUST<br />A <em>USER.</em></h2>
+          <div class="about-copy"><p class="big-copy">Привет, я Артём. Работаю на стыке визуала и технологий.</p><p>Занимаюсь видеомонтажом и разработкой. Мне нравится превращать идеи в готовые цифровые проекты - от первого кадра до последней строки кода.</p><div class="stack"><span>HTML</span><span>LISP</span><span>JAVASCRIPT</span><span>VIDEO EDITING</span></div></div>
+        </div>
+      </section>
+
+      <section class="contact section" id="contact">
+        <div class="section-head"><span>03 / CONTACT</span></div>
+        <img class="girl" src="/girl.png" alt="Аниме-девушка в наушниках" />
+        <h2>HAVE A<br /><em>PROJECT?</em></h2>
+        <div class="contact-list">
+          <a class="contact-link" href="https://mail.ru/" target="_blank" rel="noreferrer">EMAIL <small>qawestryk@mail.ru</small><span>↗</span></a>
+          <a class="contact-link" href="https://mail.google.com/" target="_blank" rel="noreferrer">GMAIL <small>qawvestry@gmail.com</small><span>↗</span></a>
+          <a class="contact-link" href="https://t.me/qawvestry" target="_blank" rel="noreferrer">TELEGRAM <small>@qawvestry</small><span>↗</span></a>
+          <button class="contact-link" type="button" data-copy="qaawest">DISCORD <small>qaawest</small><span>⧉</span></button>
+          <button class="contact-link" type="button" data-copy="+79122766067">PHONE <small>+7 912 276 6067</small><span>⧉</span></button>
+        </div>
+        <footer><span>AM-PORTFOLIO © 2027</span><span>DESIGNED & BUILT BY ARTEM MOROZOV</span><a href="#top">BACK TO TOP ↑</a></footer>
+      </section>
+    </main>
+    <script src="https://w.soundcloud.com/player/api.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

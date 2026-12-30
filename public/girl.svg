@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 360" fill="none" stroke="#111" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<!-- волосы сзади -->
+<path fill="#1b1b1b" stroke="#f2f0eb" d="M160 28C82 28 62 96 66 160c3 52-8 92-30 120 30 6 56-2 68-18l112 0c12 16 38 24 68 18-22-28-33-68-30-120 4-64-16-132-94-132z"/>
+<!-- куртка и шея -->
+<path fill="#f2f0eb" d="M58 358c4-62 36-86 76-94h52c40 8 72 32 76 94z"/>
+<path fill="#fff" d="M141 222v44l19 22 19-22v-44"/>
+<path fill="#1b1b1b" d="M134 264l26 30 26-30 10 8-24 86h-24l-24-86z"/>
+<path stroke="#ff3b30" stroke-width="6" d="M84 310l-6 46M236 310l6 46"/>
+<!-- лицо -->
+<path fill="#fff" d="M100 120c0 66 24 106 60 122 36-16 60-56 60-122 0-44-27-62-60-62s-60 18-60 62z"/>
+<!-- чёлка -->
+<path fill="#1b1b1b" d="M92 150C84 82 112 44 160 44s78 36 68 108c-8-20-14-38-16-56-6 16-12 28-20 36 2-14 0-28-4-38-12 22-32 38-58 44 8-10 12-20 13-30-13 18-27 30-41 36-4 16-7 30-10 46z"/>
+<path stroke="#777" d="M122 62c-12 10-20 24-22 42M190 60c10 6 19 17 23 28"/>
+<!-- глаза -->
+<path stroke-width="6" d="M112 148q17-12 34 0M174 148q17-12 34 0"/>
+<g fill="#111" stroke="none"><ellipse cx="130" cy="162" rx="11" ry="14"/><ellipse cx="190" cy="162" rx="11" ry="14"/></g>
+<g fill="#fff" stroke="none"><circle cx="134" cy="156" r="4.5"/><circle cx="194" cy="156" r="4.5"/><circle cx="126" cy="168" r="2"/><circle cx="186" cy="168" r="2"/></g>
+<path d="M158 182l3 5M148 208q12 8 25-2"/>
+<path stroke="#ff3b30" stroke-width="2" d="M110 186l-5 8M119 187l-5 8M206 187l-5 8M215 186l-5 8"/>
+<!-- наушники -->
+<path stroke="#f2f0eb" stroke-width="14" d="M84 150C78 68 108 22 160 22s82 46 76 128"/>
+<path stroke="#ff3b30" stroke-width="6" d="M84 150C78 68 108 22 160 22s82 46 76 128"/>
+<g fill="#f2f0eb"><rect x="68" y="134" width="32" height="62" rx="14"/><rect x="220" y="134" width="32" height="62" rx="14"/></g>
+<path stroke="#ff3b30" stroke-width="5" d="M80 150v30M240 150v30"/>
+</svg>
